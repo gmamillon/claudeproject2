@@ -1,0 +1,9 @@
+{
+  "home": {
+    "title": "Showcase",
+    "tagline": "Universe pages for artists and cultural projects.",
+    "dbUp": "Database up (schema {version})",
+    "dbDown": "Database unavailable",
+    "language": "Language"
+  }
+}
