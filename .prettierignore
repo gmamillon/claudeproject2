@@ -1,0 +1,7 @@
+pnpm-lock.yaml
+.nuxt
+.output
+CLAUDE.md
+docs/mvp.md
+docs/spec.md
+server/db/migrations
